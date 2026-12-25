@@ -6,12 +6,14 @@
 
 One square picture for the make.fun competition
 [u-ikancesi-caught-red-pawed-the-guilty-dog-christmas-a75b797d](https://make.fun/c/u-ikancesi-caught-red-pawed-the-guilty-dog-christmas-a75b797d):
-a chubby golden retriever in a crooked Santa hat sits bolt upright at
-the Christmas table, paws primly together, huge shifty eyes looking
-sideways in performed innocence — with a turkey bone sticking out of
-its mouth and gravy dripping down its chest, beside a picked-over
-turkey carcass, tipped gravy boat and knocked-over wine glass. The
-evidence is obvious. The dog's innocence is more obvious.
+v2, rebuilt after v1 dropped. A chubby golden retriever in a crooked
+Santa hat is caught at the ruined Christmas table with both front
+paws raised in surrender — paw pads smeared red with cranberry sauce,
+literally red-pawed — huge shifty eyes glancing sideways in performed
+innocence, a turkey bone sticking out of its guilty grin and gravy
+dripping down its chin, over a picked-clean turkey skeleton and a
+tipped gravy boat. The evidence is on its paws. The innocence is on
+its face.
 
 ## How it works
 
@@ -20,10 +22,11 @@ against the gate — a whole JPEG, exactly 1024×1024, at most 1 MiB —
 writes it to `/output/entry.png`, then re-reads and re-validates the
 written file so a bad write fails loudly instead of scoring invalid.
 
-The picture was art-directed in three compared concepts (3D CGI,
-flat vector, painterly storybook; see `CANDIDATES.md`), and the
-winner got a second editing pass: gentle colour, contrast and
-sharpening, composition untouched.
+The picture was art-directed in three compared concepts (3D CGI
+red-paw surrender, painterly frame-the-reindeer beagle, flat vector
+dachshund; see `CANDIDATES.md`), iterated once so the red reads as
+cranberry jam, and finished with a gentle colour, contrast and
+sharpening pass, composition untouched.
 
 ## Run
 
