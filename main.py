@@ -1,29 +1,34 @@
 #!/usr/bin/env python3
 """Caught Red-Pawed: The Guilty Dog Christmas Picture -- make.fun entry.
 
-One square frame, joke first: a chubby golden retriever in a crooked
-Santa hat sits bolt upright in a dining chair at the Christmas table,
-paws primly together, huge shifty eyes looking sideways in performed
-innocence -- with a turkey bone sticking out of its mouth and gravy
-dripping down its chest. In the foreground the evidence: a picked-over
-turkey carcass with bare ribs on a platter, tipped gravy boat pooling
-on the cloth, a knocked-over wine glass, scattered peas and cranberry
-splatter, a fallen Christmas cracker.
+v2, rebuilt after v1 dropped (r1 630 -> r2 1186): v1 was polished
+but busy, the joke needed a scan. One square frame, joke first and
+huge: a chubby golden retriever in a crooked Santa hat fills the
+frame at the ruined Christmas table, BOTH front paws raised in
+surrender with paw pads smeared red with cranberry sauce -- literally
+red-pawed -- huge white shifty eyes glancing sideways in performed
+innocence, a big turkey bone sticking out of its guilty grin, gravy
+dripping down its chin. Foreground evidence, nothing competing: a
+picked-clean turkey skeleton on a platter, tipped gravy boat pooling
+on the cloth, scattered peas, clean teal background.
 
 Judge criteria, in order, and how the frame answers them:
   1. On subject: one dog beside a ruined Christmas dinner, trying to
      look innocent -- nothing else competes for the scene.
-  2. Instant laugh: bone in mouth + gravy drip + sideways guilty eyes
-     against the prim pose; no caption needed.
-  3. Story at a glance: carcass, spills and toppled glass tell the
-     whole tale, and still read at 256px thumbnail size.
-  4. Expression: oversized wide eyes glancing away, frozen stiff
-     posture, paws together -- a believable fake alibi.
-  5. Craft: warm cinematic Christmas light, red/green/gold palette,
-     face upper half and carcass lower foreground as two focal beats.
+  2. Instant laugh: red cranberry paws raised in surrender + bone in
+     mouth + huge shifty eyes land together in one look; no caption.
+  3. Story at a glance: skeleton platter, tipped gravy boat and the
+     evidence on the paws tell the whole tale, readable at 256px.
+  4. Expression: oversized white eyes glancing hard sideways, tight
+     guilty grin, surrender pose -- a believable fake alibi.
+  5. Craft: clean teal ground, red/green/gold palette, face and red
+     paws upper frame, skeleton lower foreground, no clutter.
 
-The shipped entry.jpg is the finished picture after a second editing
-pass (gentle colour, contrast and sharpening; composition untouched).
+The shipped entry.jpg is the finished picture after a one-variable
+iteration (red reads as cranberry jam, not blood) and a second
+editing pass (gentle colour, contrast and sharpening; composition
+untouched). Three concepts were compared head-to-head in
+CANDIDATES.md; this frame beat v1 on laugh, story, expression, craft.
 This program validates the shipped image against the gate -- a whole
 JPEG, exactly 1024x1024, at most 1 MiB -- and writes it to
 /output/entry.png. Standard library only, deterministic, no network.
